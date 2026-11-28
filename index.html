@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Editors Camp – Termos e Privacidade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, calm, legal memo for a creator community
+   IDEA: the official rulebook pinned in the community's Discord
+   PICTURE: a heavy title block in the brand's black and chrome-white glow
+   COLOUR and TYPE: near-black, white, one gold accent from the logo; Archivo 800 + Inter
+   LAYOUT: one readable column, sticky section links, PT then EN */
+:root{color-scheme:light dark;--bg:light-dark(#f6f5f2,#0d0d0e);--ink:light-dark(#141414,#ececec);--mut:light-dark(#555,#a3a3a3);--line:light-dark(#dcdad5,#2a2a2c);--gold:light-dark(#9a6a12,#d8a43a);--hero:#0d0d0e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+.hero{background:var(--hero);color:#fff;padding:clamp(40px,7vw,96px) max(5vw,16px) clamp(32px,5vw,64px);background-image:radial-gradient(ellipse at 70% 0%,#ffffff22,transparent 60%)}
+.hero h1{font:800 clamp(34px,6vw,52px)/1.05 Archivo,sans-serif;margin:0 0 12px;text-wrap:balance;text-shadow:0 0 24px #ffffff55}
+.hero p{margin:0;color:#c9c9c9;max-width:60ch}
+.hero b{color:#e6b552}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+nav .scroll{display:flex;gap:4px;padding:8px max(5vw,16px)}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:12px 14px;border-radius:8px;font-weight:600;font-size:15px}
+nav a:hover,nav a:focus-visible{background:var(--line);outline:none}
+.scroll{overflow-x:auto}
+main{max-width:760px;margin:0 auto;padding:clamp(24px,4vw,56px) max(5vw,16px) 64px}
+section{padding-block:12px 28px;border-bottom:1px solid var(--line)}
+section:last-child{border:0}
+h2{font:800 clamp(26px,3.5vw,34px)/1.1 Archivo,sans-serif;margin:24px 0 8px}
+h3{font:600 17px/1.3 Inter,sans-serif;margin:24px 0 6px;color:var(--gold)}
+p,li{max-width:68ch}
+ul{padding-inline-start:20px}
+.meta{color:var(--mut);font-size:14px}
+a{color:var(--gold)}
+footer{color:var(--mut);font-size:14px;padding:24px max(5vw,16px) 40px;text-align:center}
+</style>
+</head>
+<body>
+<header class="hero">
+  <h1>Editors Camp</h1>
+  <p>Termos de Uso e Política de Privacidade dos campeonatos de edição da <b>Community Editors</b> no Discord.</p>
+</header>
+<nav><div class="scroll">
+  <a href="#termos">Termos de Uso</a>
+  <a href="#privacidade">Privacidade</a>
+  <a href="#terms">Terms of Service (EN)</a>
+  <a href="#privacy">Privacy Policy (EN)</a>
+</div></nav>
+<main>
+<p class="meta">Última atualização: 28 de novembro de 2026</p>
+
+<section id="termos">
+<h2>Termos de Uso</h2>
+<p>O Editors Camp é um bot do Discord da comunidade Community Editors que organiza campeonatos de vídeos editados publicados no TikTok. Ao participar, você concorda com estes termos.</p>
+<h3>Participação</h3>
+<ul>
+<li>Para participar, você conecta sua conta do TikTok pelo login oficial do TikTok ("Login with TikTok"). Cada pessoa do Discord pode participar com <strong>apenas uma</strong> conta do TikTok, e cada conta do TikTok só pode estar ligada a uma pessoa.</li>
+<li>Só contam vídeos publicados na conta conectada, depois do início do campeonato, com a hashtag <strong>#editorscamp</strong> na legenda.</li>
+<li>Você pode enviar quantos vídeos quiser durante o período do campeonato, inclusive várias edits com a mesma música.</li>
+<li>Cada campeonato pode exigir uma música obrigatória e ter regras próprias, prêmios e datas de início, fim e resultado, divulgados no anúncio do campeonato no Discord. Só valem links do TikTok.</li>
+</ul>
+<h3>Ranking</h3>
+<ul>
+<li>A pontuação é a soma das visualizações de todos os seus vídeos válidos. O empate é decidido pela soma de curtidas.</li>
+<li>Um vídeo só conta se tiver engajamento mínimo de 5% ((curtidas + comentários + compartilhamentos) ÷ visualizações). Esse mínimo existe para barrar visualizações falsas.</li>
+<li>Os números vêm do próprio TikTok. A contagem final é feita quando o campeonato é encerrado.</li>
+<li>Vídeos apagados, privados ou sem a hashtag deixam de contar.</li>
+</ul>
+<h3>Prêmios</h3>
+<ul>
+<li>Os prêmios do TOP 1, TOP 2 e TOP 3 são pagos via PIX para a chave cadastrada pelo participante no bot. Os vencedores também podem receber um cargo especial no servidor.</li>
+<li>Você é responsável por informar nome e chave PIX corretos.</li>
+</ul>
+<h3>Regras de conduta</h3>
+<ul>
+<li>É proibido comprar visualizações, curtidas ou usar bots, enviar vídeos de outras pessoas, prejudicar outros participantes com bots ou denúncias falsas, ou burlar as regras de qualquer outra forma. Nesses casos a organização pode desclassificar o participante e cancelar prêmios.</li>
+<li>A organização pode corrigir erros de contagem, mudar regras de campeonatos futuros e decidir casos não previstos.</li>
+</ul>
+<h3>Outras condições</h3>
+<ul>
+<li>O Editors Camp não é afiliado, patrocinado nem endossado pelo TikTok ou pelo Discord.</li>
+<li>Você pode sair a qualquer momento desconectando sua conta (veja a Política de Privacidade).</li>
+<li>Dúvidas: abra um chamado no servidor da comunidade: <a href="https://discord.com/invite/b6aTxwC6UR">discord.com/invite/b6aTxwC6UR</a>.</li>
+</ul>
+</section>
+
+<section id="privacidade">
+<h2>Política de Privacidade</h2>
+<p>Esta política explica quais dados o Editors Camp usa, para quê e como você controla isso, de acordo com a Lei Geral de Proteção de Dados (LGPD).</p>
+<h3>Dados que usamos</h3>
+<ul>
+<li><strong>Do Discord:</strong> seu ID e nome de usuário, para saber quem é cada participante.</li>
+<li><strong>Do TikTok, com a sua autorização:</strong> identificador da conta (open_id), nome de usuário (@), nome de exibição e foto de perfil, e dos vídeos que você enviar: ID, legenda, data de publicação, link, visualizações, curtidas, comentários e compartilhamentos.</li>
+<li><strong>Informados por você:</strong> nome e chave PIX, só para pagar prêmios.</li>
+</ul>
+<h3>O que não fazemos</h3>
+<ul>
+<li>Não vemos nem guardamos sua senha do TikTok. O login acontece no site oficial do TikTok.</li>
+<li>Não publicamos, apagamos nem alteramos nada na sua conta, e não enviamos mensagens em seu nome.</li>
+<li>Não vendemos nem compartilhamos seus dados com terceiros.</li>
+</ul>
+<h3>Para que usamos</h3>
+<ul>
+<li>Conferir se os vídeos são da sua conta e têm a hashtag do campeonato.</li>
+<li>Calcular o ranking e mostrar o resultado no servidor (o @ e o total de visualizações podem aparecer no ranking público).</li>
+<li>Pagar os prêmios.</li>
+</ul>
+<h3>Armazenamento e prazo</h3>
+<ul>
+<li>Os dados ficam no servidor do bot, com acesso restrito aos administradores do campeonato. As chaves de acesso do TikTok são guardadas criptografadas.</li>
+<li>Guardamos os dados enquanto sua conta estiver conectada e até 90 dias após o fim do último campeonato de que você participou, para resolver contestações e pagamentos. Depois disso eles são apagados.</li>
+</ul>
+<h3>Seus direitos e como desconectar</h3>
+<ul>
+<li>Você pode remover o acesso a qualquer momento no app do TikTok: Configurações e privacidade → Segurança → Apps e serviços conectados → Editors Camp → Remover acesso.</li>
+<li>Você pode pedir acesso, correção ou exclusão dos seus dados abrindo um chamado no servidor: <a href="https://discord.com/invite/b6aTxwC6UR">discord.com/invite/b6aTxwC6UR</a>.</li>
+<li>O bot é destinado a maiores de 13 anos, conforme as regras do TikTok e do Discord.</li>
+</ul>
+</section>
+
+<section id="terms" lang="en">
+<h2>Terms of Service</h2>
+<p>Editors Camp is a Discord bot run by the Community Editors community that organizes video editing contests for videos published on TikTok. By taking part you agree to these terms.</p>
+<ul>
+<li>You join by connecting your TikTok account through the official "Login with TikTok". Each Discord user may join with only one TikTok account, and each TikTok account may belong to only one Discord user.</li>
+<li>Only videos posted on the connected account after the contest starts and containing the hashtag <strong>#editorscamp</strong> in the caption count. You may submit as many videos as you like.</li>
+<li>Your score is the sum of views of all your valid videos; ties are broken by total likes. A video only counts if its engagement rate ((likes + comments + shares) ÷ views) is at least 5%, to filter out fake views. Final counts are taken when the contest closes.</li>
+<li>Prizes for the top 3 are paid via PIX to the key the participant registers in the bot.</li>
+<li>Buying views or likes, using bots, submitting other people's videos or otherwise cheating leads to disqualification. Organizers may correct counting errors and decide cases not covered here.</li>
+<li>Editors Camp is not affiliated with, sponsored or endorsed by TikTok or Discord.</li>
+<li>Contact: open a ticket at <a href="https://discord.com/invite/b6aTxwC6UR">discord.com/invite/b6aTxwC6UR</a>.</li>
+</ul>
+</section>
+
+<section id="privacy" lang="en">
+<h2>Privacy Policy</h2>
+<ul>
+<li><strong>Data we use:</strong> your Discord ID and username; with your authorization, from TikTok: open_id, username, display name and avatar (scopes user.info.basic and user.info.profile), and for videos you submit: ID, caption, publish date, link, view, like, comment and share counts (scope video.list); and the name and PIX key you provide for prize payment.</li>
+<li><strong>What we never do:</strong> we never see your TikTok password, never post, delete or change anything on your account, never message on your behalf, and never sell or share your data.</li>
+<li><strong>Purpose:</strong> verifying that submitted videos belong to you and carry the contest hashtag, calculating the ranking (your @ and total views may be shown on the public leaderboard), and paying prizes.</li>
+<li><strong>Storage and retention:</strong> data is kept on the bot's server, accessible only to contest admins, with TikTok tokens encrypted. It is kept while your account is connected and up to 90 days after your last contest ends, then deleted.</li>
+<li><strong>Your control:</strong> revoke access anytime in TikTok: Settings and privacy → Security → Apps and services → Editors Camp → Remove access. Request access, correction or deletion of your data by opening a ticket at <a href="https://discord.com/invite/b6aTxwC6UR">discord.com/invite/b6aTxwC6UR</a>.</li>
+</ul>
+</section>
+</main>
+<footer>Editors Camp · Community Editors</footer>
+</body>
+</html>
